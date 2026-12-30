@@ -15,7 +15,7 @@ A static site: plain HTML/CSS/JS, no build step, no framework. The only external
 - **Hero**: name, one-line pitch, availability (working student, Berlin, 15-20 h/week), portrait, skills ticker
 - **About**: summary, education, languages
 - **Experience**: Echocene (AI Engineering Intern), Acaira (AI/ML Developer), SkMotiv (Software Engineering & IoT Intern)
-- **Projects**: 16 projects with filters (LLM and RAG, ML and vision, Systems). Each tile expands for details and has a GitHub link
+- **Projects**: 15 projects with filters (LLM and RAG, ML and vision, Systems). Each tile expands for details and has a GitHub link
 - **Skills**: LLMs and agents, RAG and evaluation, engineering
 - **References** and **Contact** (email, LinkedIn, GitHub, CV download)
 
