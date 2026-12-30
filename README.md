@@ -31,7 +31,7 @@ Highlights: `rag-eval-harness`, a German ticket-triage LoRA fine-tune, a German 
 | [`vision.html`](vision.html) | Earlier clean scrolling layout. |
 | [`archive/`](archive/index.html) | Older designs kept for reference (editorial, N64, macOS, PS5, Switch, XMB). |
 | [`assets/`](assets) | Photos: `profile-3.jpg` is the portrait on the main page, `profile.jpg` is used by the older pages. |
-| [`Shazil_Katchhi_CV.pdf`](Shazil_Katchhi_CV.pdf) | CV. |
+| [`Lebenslauf_Shazil_Katchhi_DE.pdf`](Lebenslauf_Shazil_Katchhi_DE.pdf), [`Lebenslauf_Shazil_Katchhi_EN.pdf`](Lebenslauf_Shazil_Katchhi_EN.pdf) | CV in German and English. The download buttons serve the one that matches the page language. `Shazil_Katchhi_CV.pdf` is a copy of the German CV kept so old links keep working. |
 | `robots.txt`, `sitemap.xml` | Search engine files. |
 
 ## Editing
