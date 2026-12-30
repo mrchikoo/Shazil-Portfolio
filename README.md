@@ -8,7 +8,9 @@ A static site: plain HTML/CSS/JS, no build step, no dependencies beyond Google F
 
 | File | Description |
 |---|---|
-| [`index.html`](index.html) | Main portfolio, styled as a small handheld device ("SK-01"): about, experience, projects, toolkit, words, contact, CV. Keyboard navigation (arrows, `N` night mode, `M` mail, `G` GitHub, `L` LinkedIn, `?` keys). |
+| [`index.html`](index.html) | Main portfolio: a single bold scrolling page (about, experience, projects with filters, skills, references, contact) with a CV download. |
+| [`design-a.html`](design-a.html), [`design-b.html`](design-b.html) | Two alternate designs of the same content: A (editorial, side rail) and B (dark, LLM-trace theme). |
+| [`device.html`](device.html) | The earlier handheld-device ("SK-01") edition with keyboard navigation. |
 | [`vision.html`](vision.html) | Alternate, clean scrolling layout of the same content. |
 | [`archive/`](archive/index.html) | Earlier designs kept for reference (editorial, N64, macOS, PS5, Switch, XMB). |
 | [`assets/profile.jpg`](assets/profile.jpg) | Profile photo. |
