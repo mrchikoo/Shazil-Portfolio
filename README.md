@@ -6,6 +6,8 @@ Live site: <https://shazil-katchhi.vercel.app/>
 
 A static site: plain HTML/CSS/JS, no build step, no framework. The only external dependency is Google Fonts.
 
+**Languages:** German is the default. A DE/EN switch in the top bar swaps the whole page and remembers the choice in the browser. Quotes in the References section stay in their English original.
+
 ## What's on the page
 
 [`index.html`](index.html) is a single dark, neon-styled scrolling page:
@@ -39,6 +41,8 @@ The pages are plain static HTML, so edit them directly. In `index.html`:
 - **Projects**: each project is a `<div class="pr" data-c="llm|ml|sys">` block. Copy one, change the text and links. `data-c` decides which filter chip shows it.
 - **Colours**: the neon palette is the `--n1`, `--n2`, `--n3` variables at the top of the `<style>` block.
 - **Experience**: the `.job` articles in the `#experience` section.
+
+**Two languages:** `index.html` holds the German page inside `<div id="app">` and the English page inside `<template id="tpl-en">`. Change text in both. Layout and CSS are shared.
 
 When changing the layout, check it at phone width (about 375 px) as well as desktop.
 
